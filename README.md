@@ -21,6 +21,18 @@
 
 **输出**：详细的、可供审阅的论文大纲
 
+**目录结构**：
+```
+academic-paper-strategist/
+├── SKILL.md                          # 主技能文件
+├── references/
+│   ├── quality_standards.md          # 质量标准参考
+│   └── search_strategy.md            # 检索策略指南
+└── scripts/
+    ├── evaluate_samples.py           # 样例评估脚本
+    └── gap_analysis.py               # 研究空白分析脚本
+```
+
 ---
 
 ### 2. academic-paper-composer（论文撰写执行）
@@ -37,6 +49,18 @@
 
 **输出**：完整的、投稿就绪的稿件
 
+**目录结构**：
+```
+academic-paper-composer/
+├── SKILL.md                          # 主技能文件
+├── references/
+│   ├── section_guides.md             # 各章节写作指南
+│   └── writing_standards.md          # 写作标准规范
+└── scripts/
+    ├── chapter_quality_check.py      # 章节质量检查脚本
+    └── final_evaluation.py           # 最终评估脚本
+```
+
 ---
 
 ## 使用方法
@@ -44,7 +68,12 @@
 这两个技能设计为**配套使用**：
 
 1. **第一步**：使用 `academic-paper-strategist` 进行战略规划，生成优化大纲
+   - 使用 `references/` 中的标准和策略
+   - 运行 `scripts/` 中的分析脚本
+
 2. **第二步**：使用 `academic-paper-composer` 根据大纲撰写完整论文
+   - 参考 `references/` 中的写作指南
+   - 使用 `scripts/` 进行质量检查
 
 ## 安装到 Claude Code
 
@@ -62,10 +91,22 @@
 ```
 skills/
 ├── academic-paper-strategist/
-│   └── SKILL.md
+│   ├── SKILL.md
+│   ├── references/
+│   └── scripts/
 └── academic-paper-composer/
-    └── SKILL.md
+    ├── SKILL.md
+    ├── references/
+    └── scripts/
 ```
+
+## 文件统计
+
+| 组件 | 文件数 | 代码行数 |
+|------|--------|----------|
+| academic-paper-strategist | 5 | ~58,000 |
+| academic-paper-composer | 5 | ~99,000 |
+| **总计** | **10** | **~157,000** |
 
 ## 作者
 
